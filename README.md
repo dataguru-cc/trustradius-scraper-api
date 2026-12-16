@@ -70,101 +70,219 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "product_id": "1234567890",
-  "name": "string",
-  "slug": "string",
-  "url": "https://example.com/...",
-  "homepage": "string",
-  "logo": "string",
+  "product_id": "552826bca2f0781500fa6c87",
+  "name": "HubSpot CRM",
+  "slug": "hubspot-crm",
+  "url": "https://www.trustradius.com/products/hubspot-crm/reviews",
+  "homepage": "https://www.hubspot.com/products/crm",
+  "logo": "https://media.trustradius.com/product-logos/kG/MD/54OQMXSHX37V-180x180.PNG",
   "vendor": {
-    "id": "1234567890",
-    "name": "string",
-    "homepage": "string",
-    "logo": "string"
+    "id": "5061d92eec3bbf02000000cb",
+    "name": "HubSpot",
+    "homepage": "https://www.hubspot.com",
+    "logo": "https://media.trustradius.com/vendor-logos/ZJ/Zr/DR3HTSJJBX3N-180x180.PNG"
   },
   "categories": [
     {
-      "name": "string",
-      "url": "https://example.com/..."
+      "name": "Customer Relationship Management (CRM)",
+      "url": "https://www.trustradius.com/categories/crm"
     }
   ],
-  "score": 0.0,
-  "score_scale": 0,
-  "ratings_count": 0,
-  "review_count": 0,
-  "star_distribution": {},
+  "score": 8.5,
+  "score_scale": 10,
+  "ratings_count": 5576,
+  "review_count": 1770,
+  "star_distribution": {
+    "5": 1219,
+    "4": 491,
+    "3": 43,
+    "2": 10,
+    "1": 7
+  },
   "review_insights": {
-    "title": "string",
-    "based_on": "string",
-    "summary": "string",
+    "title": "Insights from HubSpot CRM Reviewers",
+    "based_on": "Based on 66 verified reviews published in the last 18 months",
+    "summary": "HubSpot CRM is primarily utilized by organizations to manage and track customer interactions, leads, and sales processes, addressing business problems related to scattered information and inefficient workflows. It serves as a central hub for customer and lead data, fostering collaboration across sales, marketing, and support teams. In TrustRadius reviews, its robust capabilities for contact and…",
     "pros": [
-      "string"
+      "Seamless integrations with various external applications",
+      "Robust contact and customer data management",
+      "Effective workflow automation for tasks and email sequences",
+      "Significant time savings through process streamlining",
+      "Simple and visual pipeline and deal management"
     ],
     "cons": [
-      "string"
+      "High pricing model, particularly for advanced features and upgrades",
+      "Limited flexibility and customization in reporting and analytics",
+      "Clunky or limited integrations with specific third-party tools",
+      "Platform navigation and overall complexity can be challenging",
+      "Desire for more flexible and native automation options"
     ]
   },
   "reviewer_company_sizes": [
     {
-      "value": "string",
-      "count": 0
+      "value": "small",
+      "count": 951
+    },
+    {
+      "value": "medium",
+      "count": 741
+    },
+    {
+      "value": "large",
+      "count": 78
     }
   ],
   "reviewer_roles": [
     {
-      "value": "string",
-      "count": 0
+      "value": "User",
+      "count": 1736
+    },
+    {
+      "value": "Support",
+      "count": 559
+    },
+    {
+      "value": "Manager",
+      "count": 436
     }
   ],
   "reviewer_countries": [
     {
-      "value": "string",
-      "count": 0
+      "value": "USA",
+      "count": 933
+    },
+    {
+      "value": "CAN",
+      "count": 158
+    },
+    {
+      "value": "IND",
+      "count": 110
     }
   ],
   "installations": {
-    "total": 0,
-    "updated": "string",
+    "total": 52985,
+    "updated": "2026-12-15T12:41:23.372Z",
     "by_industry": [
       {
-        "industry": "string",
-        "naics_code": "string",
-        "companies": 0,
-        "share_percent": 0.0
+        "industry": "Professional, Scientific, and Technical Services",
+        "naics_code": "54",
+        "companies": 11290,
+        "share_percent": 21.3
+      },
+      {
+        "industry": "Information",
+        "naics_code": "51",
+        "companies": 6503,
+        "share_percent": 12.3
       }
     ]
   },
-  "page": 0,
-  "total_pages": 0,
+  "page": 1,
+  "total_pages": 177,
   "reviews": [
     {
-      "id": "1234567890",
-      "url": "https://example.com/...",
-      "title": "string",
-      "rating": 0.0,
-      "date": "2026-01-01T12:00:00Z",
-      "source": "string",
-      "verification": "string",
-      "use_cases": "string",
+      "id": "hubspot-crm-2026-12-02-13-09-31-306",
+      "url": "https://www.trustradius.com/reviews/hubspot-crm-2026-12-02-13-09-31-306",
+      "title": "HubSpot CRM - good and also needs work",
+      "rating": 8.0,
+      "date": "2026-12-14T18:57:43.398Z",
+      "source": "Incentivized",
+      "verification": "Vetted Review",
+      "use_cases": "We use HubSpot CRM to organize our clients, their needs, our outreach & communication, as well as our marketing planning/campaigns. The product addresses the fact that we previously had at least 5-10 platforms to go to & through in order to get a complete picture of our clients, their needs, their current products, our marketing initiatives, etc.",
       "pros": [
-        "string"
+        "Marketing Studio gives a full, actionable, trackable view of marketing campaigns",
+        "Segmentation/lists & workflows help us to automate the things we know are coming so that we can focus on the day-to-day",
+        "Breeze/their AI assistant is helpful for new team members, as well as on-the-fly questions around the screen you're on & the best practices for actions we could take.",
+        "Agents are easy to build & deploy",
+        "My support team has always been easy to connect with and helpful in finding answers."
       ],
       "cons": [
-        "string"
+        "Agents are great but the credit model Definitely needs work",
+        "Breeze is very helpful but can also tell you it \"can do\" things it can't do",
+        "I sign up for a Lot of their Betas, which are amazing but also, it sometimes feels like departments are building too separate from one another to give a cohesive feel across the platform"
       ],
-      "likelihood_to_recommend": "string",
+      "likelihood_to_recommend": "I think HubSpot CRM is well suited for a business willing to put in some time upfront to learn ALL that they have to offer. It's a lot but it's worth it for the right company looking to do all things from one platform with a well-built AI assistant built in. It offers a good amount of customization opportunity. That can also be a detriment to those looking to just plug & play, as folks can get…",
       "other_answers": {},
       "reviewer": {
-        "name": "string",
-        "job_title": "string",
-        "job_type": "string",
-        "department": "string",
-        "company": "string",
-        "company_size": "string",
-        "industry": "string",
-        "headline": "string",
-        "years_experience": 0,
-        "profile_url": "https://example.com/..."
+        "name": "Tracy Siri",
+        "job_title": "CMO+",
+        "job_type": "C-Level Executive",
+        "department": "Finance and Accounting",
+        "company": "concierge wealth management",
+        "company_size": "1-10 employees",
+        "industry": null,
+        "headline": "CMO+ in Finance and Accounting at concierge wealth management (1-10 employees)",
+        "years_experience": 5,
+        "profile_url": "https://www.trustradius.com/users/6b106c7d6f61c3dac4b5944a"
+      }
+    },
+    {
+      "id": "hubspot-crm-2026-11-17-14-45-43-538",
+      "url": "https://www.trustradius.com/reviews/hubspot-crm-2026-11-17-14-45-43-538",
+      "title": "Best in class",
+      "rating": 10.0,
+      "date": "2026-12-08T18:29:12.815Z",
+      "source": "Incentivized",
+      "verification": "Vetted Review",
+      "use_cases": "I work in Marketing and use HubSpot CRM as the backbone of our Marketing operations. We use the HubSpot CRM to track both customers and prospects down the funnel, build targeted lists, see touchpoint activity to understand what marketing activities are making an impact etc.",
+      "pros": [
+        "User friendly interfact",
+        "Centralized tracking so Marketing & Sales work on the same data",
+        "Integrated with our other tools"
+      ],
+      "cons": [
+        "Nothing major - it's best in class",
+        "Sometimes it's tricky to build the reports I want to see, but I use the Hubspot MCP with Claude and view it there",
+        "Mismatch between contact & company properties"
+      ],
+      "likelihood_to_recommend": "I think it's well suited to all enterprise teams and wouldn't point out any specific scenarios to not use it.",
+      "other_answers": {},
+      "reviewer": {
+        "name": "Roxy Kaye",
+        "job_title": "Director of Integrated Marketing",
+        "job_type": "Employee",
+        "department": "Marketing",
+        "company": "Agora",
+        "company_size": "51-200 employees",
+        "industry": null,
+        "headline": "Director of Integrated Marketing in Marketing at Agora (51-200 employees)",
+        "years_experience": 5,
+        "profile_url": "https://www.trustradius.com/users/6afaeea718be3ab85ee7d71d"
+      }
+    },
+    {
+      "id": "hubspot-crm-2026-11-05-09-14-34-107",
+      "url": "https://www.trustradius.com/reviews/hubspot-crm-2026-11-05-09-14-34-107",
+      "title": "HubSpot CRM Overview",
+      "rating": 8.0,
+      "date": "2026-11-09T18:53:00.990Z",
+      "source": "Incentivized",
+      "verification": "Vetted Review",
+      "use_cases": "We mostly used HubSpot CRM as an email automation tool for customer specific campaigns. We used it because of it's analytics and it proposed 'high deliverability' usecase. It also had feedback or form (cannot specifically recall) option and that was very useful for getting customer NPS survey campaigns as it allowed our customers to select the number inside the campaign itself.",
+      "pros": [
+        "Email Analytics (geography, digital footprints, age)",
+        "Email Automation",
+        "Easy form and Survey building capabilities"
+      ],
+      "cons": [
+        "Inbuilt email/domain warmup setting",
+        "Enhanced Email activity based CRM",
+        "Email sentiment analysis (AI-feature)"
+      ],
+      "likelihood_to_recommend": "I don't want to compare, but have to say, HubSpot CRM looks like Salesforce's younger brother, who dresses well (the UI is polished) and tries to be like his elder brother(UX and Capabilites of SFDC are unmatched).\nThen again, both are two different CRMs and that's just what I think. Salesforce is for when you're unable to handle the pace at which you're scaling whereas HubSpot CRM is for an…",
+      "other_answers": {},
+      "reviewer": {
+        "name": "Anshul Kumar",
+        "job_title": "Senior Analyst - ABM Outbound",
+        "job_type": "Strategist",
+        "department": "Marketing",
+        "company": "HighRadius",
+        "company_size": "1001-5000 employees",
+        "industry": null,
+        "headline": "Senior Analyst - ABM Outbound in Marketing at HighRadius (1001-5000 employees)",
+        "years_experience": 2,
+        "profile_url": "https://www.trustradius.com/users/6ae094cf8bf3dab4bd2a94d7"
       }
     }
   ],
@@ -214,33 +332,74 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "query": "string",
+  "query": "hubspot",
   "sort": "relevant",
-  "page": 0,
-  "search_url": "https://example.com/...",
-  "total_results": 0,
-  "result_count": 0,
+  "page": 1,
+  "search_url": "https://www.trustradius.com/search?t=product&q=hubspot",
+  "total_results": 304,
+  "result_count": 24,
   "results": [
     {
-      "position": 0,
-      "name": "string",
-      "slug": "string",
-      "url": "https://example.com/...",
-      "logo": "string",
-      "star_rating": 0.0,
-      "ratings_count": 0,
-      "review_count": 0,
-      "has_score": false,
+      "position": 1,
+      "name": "HubSpot Academy",
+      "slug": "hubspot-academy",
+      "url": "https://www.trustradius.com/products/hubspot-academy/reviews",
+      "logo": "https://media.trustradius.com/product-logos/sN/3J/I810AKO1I1H4-180x180.JPEG",
+      "star_rating": 4.5,
+      "ratings_count": 112,
+      "review_count": 8,
+      "has_score": true,
       "customer_verified": false,
+      "top_rated_in": [],
+      "primary_category": {
+        "name": "eLearning Content Providers",
+        "url": "https://www.trustradius.com/elearning-content"
+      },
+      "alternatives_url": "https://www.trustradius.com/products/hubspot-academy/competitors",
+      "description": "HubSpot Academy is a free online training for inbound marketing, sales, and customer service professionals. This eLearning platform, that is available"
+    },
+    {
+      "position": 2,
+      "name": "HubSpot CRM",
+      "slug": "hubspot-crm",
+      "url": "https://www.trustradius.com/products/hubspot-crm/reviews",
+      "logo": "https://media.trustradius.com/product-logos/kG/MD/54OQMXSHX37V-180x180.PNG",
+      "star_rating": 4.5,
+      "ratings_count": 5576,
+      "review_count": 1780,
+      "has_score": true,
+      "customer_verified": true,
       "top_rated_in": [
-        "string"
+        "Customer Relationship Management (CRM)",
+        "Contact Management",
+        "Lead Management",
+        "Quote to Cash"
       ],
       "primary_category": {
-        "name": "string",
-        "url": "https://example.com/..."
+        "name": "Customer Relationship Management (CRM)",
+        "url": "https://www.trustradius.com/crm"
       },
-      "alternatives_url": "https://example.com/...",
-      "description": "string"
+      "alternatives_url": "https://www.trustradius.com/products/hubspot-crm/competitors",
+      "description": "HubSpot’s CRM enables growth-minded businesses to optimize their relationships with leads and customers. Through harnessing the power of carefully crafted"
+    },
+    {
+      "position": 4,
+      "name": "HubSpot Service Hub",
+      "slug": "hubspot-service-hub",
+      "url": "https://www.trustradius.com/products/hubspot-service-hub/reviews",
+      "logo": "https://media.trustradius.com/product-logos/GP/rr/STBNKNXHND81-180x180.PNG",
+      "star_rating": 4.0,
+      "ratings_count": 60,
+      "review_count": 18,
+      "has_score": true,
+      "customer_verified": false,
+      "top_rated_in": [],
+      "primary_category": {
+        "name": "Help Desk",
+        "url": "https://www.trustradius.com/help-desk"
+      },
+      "alternatives_url": "https://www.trustradius.com/products/hubspot-service-hub/competitors",
+      "description": "HubSpot Service Hub aims to bring customer service data and channels together in one place, and helps scale support through automation and self-service … Feedback collection by providing these capabilities within the unified HubSpot environment. Who Should Use Service Hub:Service Hub is desig"
     }
   ],
   "_metadata": {
