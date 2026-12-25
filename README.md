@@ -2,13 +2,13 @@
 
 Scrape TrustRadius with a JSON API. This repo has working Python examples for DataGuru's TrustRadius scraper APIs: TrustRadius Software Details and TrustRadius Software Search.
 
-[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0012 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
+[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0008 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
 
 ## TrustRadius APIs
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
-| [TrustRadius Software Details](#trustradius-software-details) | Get a software product's TrustRadius profile and reviews from its URL, including score, rating and review counts, star distribution, vendor, categories, review insights with pros and cons, reviewer breakdowns, installations by industry and a page of reviews with reviewer details. | $0.0022 | [https://dataguru.cc/apis/trustradius-software-details/](https://dataguru.cc/apis/trustradius-software-details/) |
+| [TrustRadius Software Details](#trustradius-software-details) | Get a software product's TrustRadius profile and reviews from its URL, including score, rating and review counts, star distribution, vendor, categories, review insights with pros and cons, reviewer breakdowns, installations by industry and a page of reviews with reviewer details. | $0.0008 | [https://dataguru.cc/apis/trustradius-software-details/](https://dataguru.cc/apis/trustradius-software-details/) |
 | [TrustRadius Software Search](#trustradius-software-search) | Search TrustRadius by keyword and get matching business software with star scores, rating and review counts, Top Rated categories, primary category and a short description. | $0.0012 | [https://dataguru.cc/apis/trustradius-software-search/](https://dataguru.cc/apis/trustradius-software-search/) |
 
 ## Quick start
@@ -44,7 +44,7 @@ All requests use the header `Authorization: Api-Key YOUR_API_KEY`. Errors return
 Get a software product's TrustRadius profile and reviews from its URL, including score, rating and review counts, star distribution, vendor, categories, review insights with pros and cons, reviewer breakdowns, installations by industry and a page of reviews with reviewer details.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/trustradius/software/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0008 per successful request ($0.80 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/trustradius-software-details/
 - Documentation: https://dataguru.cc/documentation/trustradius-software-details/
