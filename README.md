@@ -45,7 +45,7 @@ Get a software product's TrustRadius profile and reviews from its URL, including
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/trustradius/software/details`
 - Price: $0.0008 per successful request ($0.80 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/trustradius-software-details/
 - Documentation: https://dataguru.cc/documentation/trustradius-software-details/
 
@@ -305,7 +305,7 @@ Search TrustRadius by keyword and get matching business software with star score
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/trustradius/software/search`
 - Price: $0.0012 per successful request ($1.20 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/trustradius-software-search/
 - Documentation: https://dataguru.cc/documentation/trustradius-software-search/
 
