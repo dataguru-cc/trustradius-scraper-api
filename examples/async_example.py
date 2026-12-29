@@ -2,7 +2,7 @@
 
 Runs DataGuru's TrustRadius APIs and prints the JSON they return:
   - TrustRadius Software Details: $0.0008 per successful request ($0.80 per 1,000)
-  - TrustRadius Software Search: $0.0012 per successful request ($1.20 per 1,000)
+  - TrustRadius Software Search: $0.012 per successful request ($12.00 per 1,000)
 
 Setup:
     pip install -r requirements.txt

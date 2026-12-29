@@ -9,7 +9,7 @@ Scrape TrustRadius with a JSON API. This repo has working Python examples for Da
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
 | [TrustRadius Software Details](#trustradius-software-details) | Get a software product's TrustRadius profile and reviews from its URL, including score, rating and review counts, star distribution, vendor, categories, review insights with pros and cons, reviewer breakdowns, installations by industry and a page of reviews with reviewer details. | $0.0008 | [https://dataguru.cc/apis/trustradius-software-details/](https://dataguru.cc/apis/trustradius-software-details/) |
-| [TrustRadius Software Search](#trustradius-software-search) | Search TrustRadius by keyword and get matching business software with star scores, rating and review counts, Top Rated categories, primary category and a short description. | $0.0012 | [https://dataguru.cc/apis/trustradius-software-search/](https://dataguru.cc/apis/trustradius-software-search/) |
+| [TrustRadius Software Search](#trustradius-software-search) | Search TrustRadius by keyword and get matching business software with star scores, rating and review counts, Top Rated categories, primary category and a short description. | $0.012 | [https://dataguru.cc/apis/trustradius-software-search/](https://dataguru.cc/apis/trustradius-software-search/) |
 
 ## Quick start
 
@@ -304,7 +304,7 @@ Values are type placeholders from the API's published schema, not real data.
 Search TrustRadius by keyword and get matching business software with star scores, rating and review counts, Top Rated categories, primary category and a short description.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/trustradius/software/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.012 per successful request ($12.00 per 1,000)
 - Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/trustradius-software-search/
 - Documentation: https://dataguru.cc/documentation/trustradius-software-search/
